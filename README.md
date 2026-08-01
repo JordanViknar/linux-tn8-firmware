@@ -22,7 +22,7 @@ Considering the default kernel configuration currently has all modules built-in,
 | --- | --- | --- | --- | --- |
 | `lib/firmware/brcm/BCM4334B0.nvidia,tn8.hcd` | `hci_bcm` | Bluetooth | **NVIDIA SHIELD Tablet K1 Factory Image** *(Android Lollipop)* | `/system/etc/firmware/bcm43241.hcd` |
 | `lib/firmware/brcm/brcmfmac43241b0-sdio.nvidia,tn8.bin` | `brcmfmac` | Wi-Fi | **NVIDIA SHIELD Tablet K1 Factory Image** *(Android Lollipop)* | `/system/vendor/firmware/bcm43241/fw_bcmdhd.bin` |
-| `lib/firmware/brcm/brcmfmac43241b0-sdio.txt` | `brcmfmac` | Wi-Fi | **NVIDIA SHIELD Tablet K1 Factory Image** *(Android Lollipop)* | `/data/misc/wifi/firmware/nvram_43241.txt.US` |
+| `lib/firmware/brcm/brcmfmac43241b0-sdio.txt` | `brcmfmac` | Wi-Fi | **NVIDIA SHIELD Tablet K1 Factory Image** *(Android Lollipop)* | `/data/misc/wifi/firmware/nvram_43241.txt.US` <br> *(It's a modified version of `/system/etc/nvram_43241.txt` with `ccode=US`)* |
 
 Any other file is from [linux-firmware](https://gitlab.com/kernel-firmware/linux-firmware).
 
